@@ -1,0 +1,42 @@
+body {
+  font-family: "Roboto", sans-serif;
+  overflow-x: hidden;
+}
+.topBar i:hover {
+  color: var(--bs-primary) !important;
+}
+.navbar img {
+  max-width: 150px;
+}
+.btn:hover {
+  background-color: white;
+  color: var(--bs-primary) !important;
+}
+
+.page-banner {
+  height: 400px;
+  overflow: hidden;
+}
+
+.page-banner img {
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.page-banner .overlay {
+  z-index: 1;
+}
+
+.page-banner h1,
+.page-banner .breadcrumb-text {
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+ul.my-list li {
+  margin-bottom: 15px;
+}
+ul.my-list li a:hover {
+  color: var(--bs-primary) !important;
+}

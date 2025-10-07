@@ -1,0 +1,181 @@
+:root {
+}
+body {
+  font-family: "Roboto", sans-serif;
+  overflow-x: hidden;
+}
+.topBar i:hover {
+  color: var(--bs-primary) !important;
+}
+.navbar img {
+  max-width: 150px;
+}
+.btn:hover {
+  background-color: white;
+  color: var(--bs-primary) !important;
+}
+.carousel-caption {
+  top: 20%;
+  left: 10%;
+  right: auto;
+  bottom: auto;
+  position: absolute;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.carousel-caption h2 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.carousel-caption h2 span {
+  font-weight: 700;
+  font-size: 3.5rem;
+  color: var(--bs-primary);
+}
+
+.carousel-caption p {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+  max-width: 600px;
+}
+
+@media (max-width: 767.98px) {
+  .carousel-caption {
+    top: 10%;
+    left: 5%;
+    right: 5%;
+    text-align: center;
+  }
+
+  .carousel-caption h2 {
+    font-size: 1.75rem;
+  }
+
+  .carousel-caption h2 span {
+    font-size: 2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.95rem;
+  }
+}
+.card {
+  background-color: rgb(134, 197, 240);
+}
+.card:nth-child(2) {
+  background-color: rgb(41, 160, 240);
+}
+.card .card-btn {
+  width: 40%;
+  text-align: center;
+  margin: auto;
+  border: 1px solid white;
+}
+.card i {
+  font-size: 50px;
+}
+.container .btn {
+  border: 1px solid var(--bs-primary);
+}
+.container .btn:hover {
+  color: white !important;
+  background-color: var(--bs-primary);
+}
+
+.image-stack {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+}
+
+.image-stack :nth-child(1) {
+  width: 70%;
+}
+
+.image-stack :nth-child(2) {
+  position: absolute;
+  top: -40px;
+  left: 40%;
+  width: 65%;
+  z-index: 1;
+}
+
+@media (max-width: 767.98px) {
+  .image-stack {
+    display: none;
+  }
+}
+
+.zoom-img {
+  transition: transform 0.3s ease;
+}
+
+.zoom-img:hover {
+  transform: scale(1.05);
+}
+
+.img-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+.doctorImg p {
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 25px;
+  max-width: 600px;
+  width: 90%;
+}
+
+@media (max-width: 767.98px) {
+  .doctorImg p {
+    font-size: 18px;
+    top: 50%;
+    max-width: 90%;
+    padding: 0 15px;
+  }
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+.carousel .card {
+  background-color: white;
+}
+.Contact {
+  background-color: rgb(134, 197, 240);
+}
+.Online {
+  background-color: rgb(41, 160, 240);
+}
+.Appointment .row .col {
+  padding: 50px;
+}
+.Appointment .row .col a {
+  text-decoration: none;
+  border: 1px solid white;
+  height: fit-content;
+  padding: 10px;
+  border-radius: 20px;
+}
+.Appointment .row .col a:hover {
+  color: rgb(41, 160, 240) !important;
+  background-color: white;
+}
+ul.my-list li {
+  margin-bottom: 15px;
+}
+ul.my-list li a:hover {
+  color: var(--bs-primary) !important;
+}
